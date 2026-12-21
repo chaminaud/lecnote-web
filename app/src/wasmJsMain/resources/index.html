@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>LecNote</title>
+    <meta name="description" content="Entraînement à la lecture de notes, de rythmes et d'accords au piano.">
+    <meta name="theme-color" content="#3949AB">
+    <link rel="icon" type="image/svg+xml" href="icon.svg">
+    <style>
+        html, body { margin: 0; padding: 0; height: 100%; overflow: hidden; background: #FFFBF7; }
+        @media (prefers-color-scheme: dark) { html, body { background: #131316; } }
+        #app { position: fixed; inset: 0; }
+        #loading { position: fixed; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center;
+                   font-family: system-ui, sans-serif; color: #3949AB; gap: 16px; }
+        #loading img { width: 96px; height: 96px; }
+    </style>
+    <script src="audio.js"></script>
+    <script src="midi.js"></script>
+    <script type="application/javascript" src="lecnote.js"></script>
+</head>
+<body>
+<div id="loading"><img src="icon.svg" alt=""><div>LecNote…</div></div>
+<div id="app"></div>
+</body>
+</html>

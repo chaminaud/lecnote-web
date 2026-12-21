@@ -1,0 +1,12 @@
+.gradle/
+build/
+/.kotlin/
+/.idea/
+*.iml
+.DS_Store
+/local.properties
+__pycache__/
+build/
+.gradle/
+.kotlin/
+kotlin-js-store/

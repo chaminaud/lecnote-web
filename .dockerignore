@@ -1,0 +1,4 @@
+*
+!Dockerfile
+!docker/
+!app/build/dist/wasmJs/productionExecutable/

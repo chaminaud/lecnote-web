@@ -1,0 +1,10 @@
+services:
+  lecnote:
+    # Image construite et poussée avec ./push.sh dans la registry du serveur.
+    image: localhost:5000/lecnote:latest
+    x-runtipi:
+      is_main: true
+      internal_port: 8080
+
+x-runtipi:
+  schema_version: 2

@@ -1,0 +1,18 @@
+{
+  "name": "LecNote",
+  "id": "lecnote",
+  "available": true,
+  "short_desc": "Entraînement à la lecture de notes, de rythmes et d'accords au piano",
+  "description": "Lecture de notes (clés de Sol, Fa, Ut 3e, grande portée, armures, accords, mélodies), lecture rythmique avec métronome, apprentissage des accords, statistiques. Se branche sur un piano électronique en USB (Web MIDI).",
+  "author": "herve",
+  "source": "https://github.com/chaminaud/lecnote-web",
+  "port": 8094,
+  "categories": ["utilities"],
+  "tipi_version": 1,
+  "version": "latest",
+  "exposable": true,
+  "dynamic_config": true,
+  "force_pull": true,
+  "supported_architectures": ["amd64"],
+  "form_fields": []
+}
